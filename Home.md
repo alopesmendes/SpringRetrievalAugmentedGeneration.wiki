@@ -6,7 +6,6 @@ Welcome to the **Image RAG** project documentation. This wiki contains comprehen
 
 ### Architecture & Design
 - [[Architecture]] - Hexagonal architecture guide and layer boundaries
-- [[Example]] - Code examples and implementation patterns
 
 ### Development Guidelines
 - [[Rules]] - Naming conventions and coding rules

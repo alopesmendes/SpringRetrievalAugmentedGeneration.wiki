@@ -3,7 +3,6 @@
 **Architecture**
 - [[Home]]
 - [[Architecture]]
-- [[Example]]
 
 **Development**
 - [[Rules]]
