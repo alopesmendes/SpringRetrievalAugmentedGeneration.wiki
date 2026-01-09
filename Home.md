@@ -16,6 +16,9 @@ Welcome to the **Image RAG** project documentation. This wiki contains comprehen
 - [[Git Conventions]] - Commit message format and branch naming
 - [[GitHub Setup]] - Environments, secrets, and Render configuration
 
+### Integration Tests Troubleshoot
+- [[Integration Tests Troubleshoot]] - How to launch integrationt tests (mostly mongodb instructions)
+
 ---
 
 ## 🔗 Quick Links
