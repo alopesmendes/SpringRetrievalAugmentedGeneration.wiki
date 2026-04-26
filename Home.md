@@ -17,7 +17,7 @@ Welcome to the **Image RAG** project documentation. This wiki contains comprehen
 - [[GitHub Setup]] - Environments, secrets, and Render configuration
 
 ### Integration Tests Troubleshoot
-- [[Integration Tests Troubleshoot]] - How to launch integrationt tests (mostly mongodb instructions)
+- [[INTEGRATION_TESTS_TROUBLESHOOTING]] - How to launch integrationt tests (mostly mongodb instructions)
 
 ---
 

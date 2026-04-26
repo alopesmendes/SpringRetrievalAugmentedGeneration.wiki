@@ -8,7 +8,7 @@
 - [[Rules]]
 - [[API Contracts]]
 - [[Test Strategy]]
-- [[Integration Tests Troubleshoot]]
+- [[INTEGRATION_TESTS_TROUBLESHOOTING]]
 
 **CI/CD**
 - [[Git Conventions]]
